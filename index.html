@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLUE CLUB — Mystery Games by FlexBible</title>
+
+    <!-- FB icon in the browser tab -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23ed65ad' stroke='%23202020' stroke-width='5'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23202020'%3EFB%3C/text%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">CLUE<span>CLUB.</span></div>
+
+        <nav>
+            <a href="#games">Games</a>
+            <a href="#" id="profileLink" onclick="showProfile(); return false;">👤 Profile</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <!-- FLEXBIBLE BADGE -->
+        <a href="#about" class="creator">
+            <span class="fb-mark">FB</span>
+            <span class="creator-text">by <b>FlexBible</b></span>
+        </a>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="tag">✦ YOUR DAILY DOSE OF MYSTERY</div>
+
+            <h1>Think you can<br>
+                <span>figure it out?</span>
+            </h1>
+
+            <p>
+                Six chances. Six clues. One mystery.
+                <br>How good are your guessing skills?
+            </p>
+
+            <a href="#games" class="main-button">
+                EXPLORE GAMES ↓
+            </a>
+
+            <div class="hero-signature">✦ A FLEXBIBLE PROJECT ✦</div>
+        </section>
+
+        <section class="stats-section">
+
+            <div class="stats-heading">
+                <div>
+                    <p>✦ YOUR PROGRESS</p>
+                    <h2>Player statistics.</h2>
+                </div>
+
+                <button class="tracker-button" onclick="showProfile()">
+                    OPEN MY TRACKER →
+                </button>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>🏆</span>
+                    <p>TOTAL SCORE</p>
+                    <h3 id="totalScore">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>🎮</span>
+                    <p>GAMES PLAYED</p>
+                    <h3 id="gamesPlayed">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>🎯</span>
+                    <p>WIN RATE</p>
+                    <h3 id="winRate">0%</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>⭐</span>
+                    <p>BEST SCORE</p>
+                    <h3 id="bestScore">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>🔥</span>
+                    <p>BEST STREAK</p>
+                    <h3 id="bestStreak">0</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="games" id="games">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">PICK YOUR CHALLENGE</p>
+                    <h2>Choose your game.</h2>
+                </div>
+
+                <p class="game-count">04 GAMES + DAILY MYSTERY</p>
+            </div>
+
+            <!-- DAILY MYSTERY -->
+            <div class="daily-card">
+                <div>
+                    <div class="card-number">✦ DAILY MYSTERY · <span id="dailyDate"></span></div>
+                    <h3>Today's mystery</h3>
+                    <p id="dailyText">One mystery for everyone. A new one every day.</p>
+                    <div id="dailyGrid"></div>
+                </div>
+
+                <button onclick="startDaily()" id="dailyButton">
+                    PLAY TODAY ↗
+                </button>
+            </div>
+
+            <div class="game-grid">
+
+                <div class="game-card pink">
+                    <div class="card-number">01 / POP CULTURE</div>
+                    <div class="card-icon">🎬</div>
+                    <h3>Pop Culture</h3>
+                    <p>Movies, music, celebrities and everything in between.</p>
+                    <button onclick="selectGame('Pop Culture')">
+                        PLAY NOW ↗
+                    </button>
+                </div>
+
+                <div class="game-card blue">
+                    <div class="card-number">02 / BRAND DETECTIVE</div>
+                    <div class="card-icon">👜</div>
+                    <h3>Brand Detective</h3>
+                    <p>Recognize the brands behind the biggest names.</p>
+                    <button onclick="selectGame('Brand Detective')">
+                        PLAY NOW ↗
+                    </button>
+                </div>
+
+                <div class="game-card yellow">
+                    <div class="card-number">03 / MYSTERY BOX</div>
+                    <div class="card-icon">🔍</div>
+                    <h3>Mystery Box</h3>
+                    <p>Strange objects, hidden meanings and unexpected clues.</p>
+                    <button onclick="selectGame('Mystery Box')">
+                        PLAY NOW ↗
+                    </button>
+                </div>
+
+                <div class="game-card green">
+                    <div class="card-number">04 / RANDOM KNOWLEDGE</div>
+                    <div class="card-icon">🧠</div>
+                    <h3>Random Knowledge</h3>
+                    <p>Test what you know about the world around you.</p>
+                    <button onclick="selectGame('Random Knowledge')">
+                        PLAY NOW ↗
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="game-message" id="gameMessage">
+                ✦ Choose a category to start your adventure.
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- GAME SCREEN -->
+
+    <section class="game-screen" id="gameScreen">
+
+        <div class="game-top">
+            <button class="back-button" onclick="backToGames()">
+                ← BACK TO GAMES
+            </button>
+
+            <span id="gameTopTitle">CLUE CLUB ✦ POP CULTURE</span>
+
+            <div class="game-top-right">
+                <span class="streak-pill" id="streakPill">🔥 0</span>
+                <button class="sound-button" id="soundButton" onclick="toggleSound()">🔊</button>
+            </div>
+        </div>
+
+        <div class="game-container">
+
+            <div class="game-label" id="gameLabel">✦ MYSTERY #001</div>
+
+            <h2 id="gameQuestion">Who am I?</h2>
+
+            <p class="game-description" id="gameDescription">
+                Guess the mystery artist using six clues.
+            </p>
+
+            <div class="game-meta">
+                <div>
+                    <span>ATTEMPTS</span>
+                    <strong id="attemptCounter">0 / 6</strong>
+                </div>
+                <div>
+                    <span>⏱ TIME</span>
+                    <strong id="timer">0:00</strong>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <!-- HIDDEN ANSWER: _ _ _ _ _ -->
+            <div class="answer-reveal" id="answerReveal"></div>
+
+            <div class="clue-box">
+                <div class="clue-title">
+                    <span>🔍</span>
+                    <span id="clueNumber">CLUE 01 / 06</span>
+                </div>
+
+                <ol id="clueList"></ol>
+            </div>
+
+            <div class="answer-area">
+
+                <label for="answerInput">YOUR GUESS</label>
+
+                <input
+                    type="text"
+                    id="answerInput"
+                    placeholder="Who do you think it is?"
+                    autocomplete="off"
+                >
+
+                <button id="submitButton" onclick="checkAnswer()">
+                    SUBMIT ANSWER →
+                </button>
+
+                <p id="feedback"></p>
+
+            </div>
+
+            <div class="result-box" id="resultBox">
+
+                <div id="resultEmoji">🎉</div>
+
+                <h3 id="resultTitle">YOU GOT IT!</h3>
+
+                <p id="resultDescription"></p>
+
+                <div class="score">
+                    <span>YOUR SCORE</span>
+                    <strong id="scoreValue">100</strong>
+                    <p id="scoreBreakdown"></p>
+                </div>
+
+                <div class="share-grid" id="shareGrid"></div>
+
+                <button onclick="shareResult()" class="share-button">
+                    SHARE RESULT ⧉
+                </button>
+
+                <p id="shareMessage"></p>
+
+                <button onclick="restartGame()" class="restart-button" id="restartButton">
+                    PLAY AGAIN ↻
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROFILE & TRACKER SCREEN -->
+
+    <section class="profile-screen" id="profileScreen">
+
+        <div class="game-top">
+            <button class="back-button" onclick="backToGames()">
+                ← BACK TO GAMES
+            </button>
+            <span>CLUE CLUB ✦ MY TRACKER</span>
+        </div>
+
+        <div class="profile-wrap">
+
+            <!-- PROFILE CARD -->
+            <div class="panel profile-card">
+
+                <div class="big-avatar" id="profileAvatar">🕵️</div>
+
+                <div class="profile-info">
+                    <p class="panel-label">✦ PLAYER PROFILE</p>
+                    <h2 id="profileName">Player</h2>
+                    <p class="level-text">
+                        <b id="levelNumber">LEVEL 1</b> ·
+                        <span id="levelProgressText">0 / 200 pts to level 2</span>
+                    </p>
+                    <div class="progress-bar">
+                        <div id="levelFill"></div>
+                    </div>
+                </div>
+
+                <button class="small-button" onclick="toggleEditProfile()">
+                    EDIT ✎
+                </button>
+
+            </div>
+
+            <!-- EDIT PROFILE -->
+            <div class="panel edit-panel" id="editPanel">
+
+                <label for="nameInput" class="panel-label">NICKNAME</label>
+                <input type="text" id="nameInput" maxlength="16" autocomplete="off">
+
+                <p class="panel-label">CHOOSE YOUR AVATAR</p>
+                <div class="avatar-options" id="avatarOptions"></div>
+
+                <button class="primary-button" onclick="saveProfile()">
+                    SAVE PROFILE ✓
+                </button>
+
+            </div>
+
+            <div class="tracker-grid">
+
+                <!-- DAILY CALENDAR -->
+                <div class="panel">
+                    <p class="panel-label">📅 DAILY MYSTERY CALENDAR</p>
+
+                    <div class="calendar-head">
+                        <button onclick="changeMonth(-1)">←</button>
+                        <h3 id="calendarTitle"></h3>
+                        <button onclick="changeMonth(1)">→</button>
+                    </div>
+
+                    <div class="calendar" id="calendar"></div>
+
+                    <div class="calendar-legend">
+                        <span><i class="dot won"></i> Solved</span>
+                        <span><i class="dot lost"></i> Missed</span>
+                        <span><i class="dot today"></i> Today</span>
+                    </div>
+                </div>
+
+                <!-- WIN RATE BY GAME -->
+                <div class="panel">
+                    <p class="panel-label">📊 WIN RATE BY GAME</p>
+                    <div id="gameBars"></div>
+                </div>
+
+            </div>
+
+            <!-- ACHIEVEMENTS -->
+            <div class="panel">
+                <p class="panel-label">🏅 ACHIEVEMENTS <span id="achievementCount"></span></p>
+                <div class="achievement-grid" id="achievementGrid"></div>
+            </div>
+
+            <!-- HISTORY -->
+            <div class="panel">
+                <p class="panel-label">🕓 RECENT GAMES</p>
+                <div id="historyList"></div>
+            </div>
+
+            <button class="reset-button" id="resetButton" onclick="resetProgress()">
+                RESET ALL PROGRESS
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- POP-UP MESSAGE (achievements etc.) -->
+    <div class="toast" id="toast"></div>
+
+    <footer id="about">
+        <div class="logo">CLUE<span>CLUB.</span></div>
+
+        <div class="made-by">
+            <span class="fb-mark small">FB</span>
+            <span>DESIGNED &amp; CODED BY FLEXBIBLE</span>
+        </div>
+
+        <p>MADE FOR THE CURIOUS. ✦ EST. 2026</p>
+    </footer>
+
+    <!-- CONFETTI LAYER -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
