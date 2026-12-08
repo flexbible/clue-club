@@ -1534,3 +1534,22 @@ renderGameCards();
 renderStatistics();
 renderDaily();
 renderProfileLink();
+
+
+// =====================================================
+// 25. WELCOME POP-UP
+// =====================================================
+
+function closeWelcome(event) {
+
+    // clicking on the card itself should not close it — only the dark background or the button
+    if (event && event.target !== event.currentTarget) return;
+
+    document.getElementById("welcomeOverlay").classList.add("hidden");
+}
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        document.getElementById("welcomeOverlay").classList.add("hidden");
+    }
+});
