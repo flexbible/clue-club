@@ -107,7 +107,7 @@
                     <h2>Choose your game.</h2>
                 </div>
 
-                <p class="game-count">04 GAMES + DAILY MYSTERY</p>
+                <p class="game-count" id="gameCount">GAMES + DAILY MYSTERY</p>
             </div>
 
             <!-- DAILY MYSTERY -->
@@ -124,49 +124,8 @@
                 </button>
             </div>
 
-            <div class="game-grid">
-
-                <div class="game-card pink">
-                    <div class="card-number">01 / POP CULTURE</div>
-                    <div class="card-icon">🎬</div>
-                    <h3>Pop Culture</h3>
-                    <p>Movies, music, celebrities and everything in between.</p>
-                    <button onclick="selectGame('Pop Culture')">
-                        PLAY NOW ↗
-                    </button>
-                </div>
-
-                <div class="game-card blue">
-                    <div class="card-number">02 / BRAND DETECTIVE</div>
-                    <div class="card-icon">👜</div>
-                    <h3>Brand Detective</h3>
-                    <p>Recognize the brands behind the biggest names.</p>
-                    <button onclick="selectGame('Brand Detective')">
-                        PLAY NOW ↗
-                    </button>
-                </div>
-
-                <div class="game-card yellow">
-                    <div class="card-number">03 / MYSTERY BOX</div>
-                    <div class="card-icon">🔍</div>
-                    <h3>Mystery Box</h3>
-                    <p>Strange objects, hidden meanings and unexpected clues.</p>
-                    <button onclick="selectGame('Mystery Box')">
-                        PLAY NOW ↗
-                    </button>
-                </div>
-
-                <div class="game-card green">
-                    <div class="card-number">04 / RANDOM KNOWLEDGE</div>
-                    <div class="card-icon">🧠</div>
-                    <h3>Random Knowledge</h3>
-                    <p>Test what you know about the world around you.</p>
-                    <button onclick="selectGame('Random Knowledge')">
-                        PLAY NOW ↗
-                    </button>
-                </div>
-
-            </div>
+            <!-- GAME CARDS are created automatically from mysteries.js -->
+            <div class="game-grid" id="gameGrid"></div>
 
             <div class="game-message" id="gameMessage">
                 ✦ Choose a category to start your adventure.
@@ -398,6 +357,7 @@
     <!-- CONFETTI LAYER -->
     <canvas id="confettiCanvas"></canvas>
 
+    <script src="mysteries.js"></script>
     <script src="script.js"></script>
 
 </body>

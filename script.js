@@ -1,354 +1,7 @@
-// CLUE CLUB — MYSTERY GAMES
-
-// =====================================================
-// 1. MYSTERY DATABASES (one list for each game)
-// =====================================================
-
-
-// ---------- 01 / POP CULTURE ----------
-
-const popCultureMysteries = [
-
-    {
-        answer: "The Weeknd",
-        accepted: ["the weeknd", "weeknd", "abel tesfaye"],
-
-        clues: [
-            "I am a globally famous music artist.",
-            "I was born in Canada.",
-            "My real name is Abel Tesfaye.",
-            "I released the hit song Blinding Lights.",
-            "One of my famous albums is called Starboy.",
-            "My stage name starts with the word 'The'."
-        ]
-    },
-
-    {
-        answer: "Taylor Swift",
-        accepted: ["taylor swift"],
-
-        clues: [
-            "I am one of the most successful artists in the world.",
-            "I started my career in country music.",
-            "I was born in Pennsylvania, USA.",
-            "My fans are known as Swifties.",
-            "I released an album called 1989.",
-            "One of my famous songs is Love Story."
-        ]
-    },
-
-    {
-        answer: "Billie Eilish",
-        accepted: ["billie eilish", "billie"],
-
-        clues: [
-            "I am an American singer and songwriter.",
-            "I became famous at a very young age.",
-            "My brother FINNEAS often works with me.",
-            "I released the song bad guy.",
-            "I won multiple Grammy Awards.",
-            "My first name is Billie."
-        ]
-    },
-
-    {
-        answer: "Drake",
-        accepted: ["drake", "aubrey graham"],
-
-        clues: [
-            "I am a famous rapper and singer.",
-            "I was born in Canada.",
-            "I also worked as an actor when I was younger.",
-            "My real name is Aubrey Graham.",
-            "One of my famous albums is Take Care.",
-            "My stage name is also a word for a male duck."
-        ]
-    },
-
-    {
-        answer: "Rihanna",
-        accepted: ["rihanna", "robyn rihanna fenty"],
-
-        clues: [
-            "I am a famous singer and businesswoman.",
-            "I was born in Barbados.",
-            "My beauty brand is called Fenty Beauty.",
-            "One of my famous songs is Umbrella.",
-            "My full name includes Robyn.",
-            "My stage name is Rihanna."
-        ]
-    }
-
-];
-
-
-// ---------- 02 / BRAND DETECTIVE ----------
-
-const brandMysteries = [
-
-    {
-        answer: "Nike",
-        accepted: ["nike"],
-
-        clues: [
-            "I am one of the biggest sportswear brands in the world.",
-            "I was founded in the USA in the 1960s.",
-            "I am named after the Greek goddess of victory.",
-            "Michael Jordan has his own famous line of shoes with me.",
-            "My logo is a simple tick called the Swoosh.",
-            "My slogan is 'Just Do It'."
-        ]
-    },
-
-    {
-        answer: "Apple",
-        accepted: ["apple", "apple inc"],
-
-        clues: [
-            "I am a technology company from California.",
-            "I was founded in 1976.",
-            "Steve Jobs was one of my founders.",
-            "I make laptops called MacBooks.",
-            "I created the iPhone.",
-            "My logo is a fruit with a bite taken out of it."
-        ]
-    },
-
-    {
-        answer: "Starbucks",
-        accepted: ["starbucks", "starbucks coffee"],
-
-        clues: [
-            "You can find me in almost every big city.",
-            "I opened my first store in Seattle in 1971.",
-            "My name comes from a character in the novel Moby-Dick.",
-            "I am famous for my Frappuccino.",
-            "My logo is a green siren with long hair.",
-            "Baristas often write your name on my cups."
-        ]
-    },
-
-    {
-        answer: "McDonald's",
-        accepted: ["mcdonalds", "mcdonald", "macdonalds", "mcd"],
-
-        clues: [
-            "I am one of the biggest restaurant chains in the world.",
-            "I was started by two brothers in California.",
-            "My mascot is a clown named Ronald.",
-            "My slogan is 'I'm lovin' it'.",
-            "My most famous burger is the Big Mac.",
-            "My logo is the Golden Arches, a yellow letter M."
-        ]
-    },
-
-    {
-        answer: "Chanel",
-        accepted: ["chanel"],
-
-        clues: [
-            "I am a luxury fashion house from France.",
-            "I was founded more than 100 years ago.",
-            "My founder was known as Coco.",
-            "I made the little black dress famous.",
-            "My most famous perfume is called No. 5.",
-            "My logo is two interlocking letters C."
-        ]
-    }
-
-];
-
-
-// ---------- 03 / MYSTERY BOX ----------
-
-const mysteryBoxMysteries = [
-
-    {
-        answer: "Umbrella",
-        accepted: ["umbrella", "an umbrella"],
-
-        clues: [
-            "Most of the time I just wait by the door.",
-            "When the sky changes, suddenly everyone needs me.",
-            "I have a handle.",
-            "I open and close.",
-            "I have thin metal ribs.",
-            "I keep you dry when it rains."
-        ]
-    },
-
-    {
-        answer: "Clock",
-        accepted: ["clock", "a clock", "watch", "wall clock"],
-
-        clues: [
-            "I work all day and all night.",
-            "I have a face, but no eyes.",
-            "I have hands, but I can't hold anything.",
-            "I often hang on a wall.",
-            "Some of me go 'tick-tock'.",
-            "I tell you what time it is."
-        ]
-    },
-
-    {
-        answer: "Candle",
-        accepted: ["candle", "a candle"],
-
-        clues: [
-            "I bring a cozy mood to a room.",
-            "The longer I stand, the shorter I get.",
-            "I am often made of wax.",
-            "I have a wick.",
-            "You blow me out on your birthday.",
-            "You light me with a match."
-        ]
-    },
-
-    {
-        answer: "Mirror",
-        accepted: ["mirror", "a mirror"],
-
-        clues: [
-            "I show you everything, but I keep nothing.",
-            "You can find me in almost every bathroom.",
-            "I am usually made of glass.",
-            "I swap your left and right.",
-            "An evil queen asked me who was the fairest of them all.",
-            "You look into me to check your hair."
-        ]
-    },
-
-    {
-        answer: "Key",
-        accepted: ["key", "a key", "keys"],
-
-        clues: [
-            "I am small and very easy to lose.",
-            "I have teeth, but I can't bite.",
-            "I often hang on a ring with my friends.",
-            "I am usually made of metal.",
-            "I fit perfectly into a lock.",
-            "Without me, you can't open your front door."
-        ]
-    }
-
-];
-
-
-// ---------- 04 / RANDOM KNOWLEDGE ----------
-
-const randomKnowledgeMysteries = [
-
-    {
-        answer: "Japan",
-        accepted: ["japan"],
-
-        clues: [
-            "I am an island country in Asia.",
-            "I am made up of thousands of islands.",
-            "My highest mountain is a famous volcano.",
-            "Sushi and ramen are popular dishes here.",
-            "My flag is white with a red circle.",
-            "My capital is Tokyo."
-        ]
-    },
-
-    {
-        answer: "Italy",
-        accepted: ["italy"],
-
-        clues: [
-            "I am a country in Southern Europe.",
-            "Two tiny independent countries are located inside me.",
-            "The Leaning Tower is here.",
-            "Pizza and pasta are famous here.",
-            "My shape looks like a boot.",
-            "My capital is Rome."
-        ]
-    },
-
-    {
-        answer: "Egypt",
-        accepted: ["egypt"],
-
-        clues: [
-            "I am a country in Africa.",
-            "Most of my land is desert.",
-            "The Nile river flows through me.",
-            "Cleopatra once ruled here.",
-            "The Great Pyramids of Giza are here.",
-            "My capital is Cairo."
-        ]
-    },
-
-    {
-        answer: "Brazil",
-        accepted: ["brazil", "brasil"],
-
-        clues: [
-            "I am the largest country in South America.",
-            "My official language is Portuguese.",
-            "Most of the Amazon rainforest is here.",
-            "My Carnival is one of the biggest parties in the world.",
-            "My football team has won the World Cup five times.",
-            "Rio de Janeiro is my most famous city."
-        ]
-    },
-
-    {
-        answer: "Kazakhstan",
-        accepted: ["kazakhstan", "kazakstan", "qazaqstan"],
-
-        clues: [
-            "I am the largest landlocked country in the world.",
-            "I am in Central Asia.",
-            "Wild apples are believed to come from my mountains.",
-            "Rockets fly to space from my Baikonur Cosmodrome.",
-            "My biggest city is Almaty.",
-            "My capital is Astana."
-        ]
-    }
-
-];
-
-
-// =====================================================
-// ALL GAMES (texts for each game screen)
-// =====================================================
-
-const games = {
-
-    "Pop Culture": {
-        question: "Who am I?",
-        description: "Guess the mystery artist using six clues.",
-        placeholder: "Who do you think it is?",
-        mysteries: popCultureMysteries
-    },
-
-    "Brand Detective": {
-        question: "Which brand am I?",
-        description: "Guess the mystery brand using six clues.",
-        placeholder: "Which brand is it?",
-        mysteries: brandMysteries
-    },
-
-    "Mystery Box": {
-        question: "What am I?",
-        description: "Guess the mystery object using six clues.",
-        placeholder: "What do you think it is?",
-        mysteries: mysteryBoxMysteries
-    },
-
-    "Random Knowledge": {
-        question: "Where am I?",
-        description: "Guess the mystery country using six clues.",
-        placeholder: "Which country is it?",
-        mysteries: randomKnowledgeMysteries
-    }
-
-};
-
+// CLUE CLUB — GAME LOGIC
+//
+// All games and mysteries live in mysteries.js
+// (it is loaded before this file, so "games" is already available here)
 
 // =====================================================
 // 2. GAME SETTINGS AND VARIABLES
@@ -805,6 +458,8 @@ function revealRandomLetter() {
 function cleanText(text) {
 
     return text
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")   // é → e, ñ → n
         .toLowerCase()
         .replace(/[^a-z0-9 ]/g, "")   // remove punctuation like ' ! . ,
         .replace(/\s+/g, " ")         // turn many spaces into one
@@ -1230,19 +885,14 @@ document.getElementById("answerInput").addEventListener(
 // 19. PLAYER STATISTICS & TRACKER DATA
 // =====================================================
 
-const GAME_ICONS = {
-    "Pop Culture": "🎬",
-    "Brand Detective": "👜",
-    "Mystery Box": "🔍",
-    "Random Knowledge": "🧠"
-};
+// icons and colors come from mysteries.js
+const GAME_ICONS = {};
+const GAME_COLORS = {};
 
-const GAME_COLORS = {
-    "Pop Culture": "#f5b2d5",
-    "Brand Detective": "#b5c7fa",
-    "Mystery Box": "#f8dc91",
-    "Random Knowledge": "#b7ddc1"
-};
+Object.keys(games).forEach(function(gameName) {
+    GAME_ICONS[gameName] = games[gameName].icon;
+    GAME_COLORS[gameName] = games[gameName].color;
+});
 
 const AVATARS = ["🕵️", "🦊", "🐱", "🐼", "🦄", "👽", "🐸", "🌸", "🐙", "👑"];
 
@@ -1279,7 +929,7 @@ const ACHIEVEMENTS = [
     },
     {
         id: "explorer", icon: "🌍", title: "Explorer",
-        description: "Win at least once in all 4 games.",
+        description: "Win at least once in every game.",
         check: function(s) {
             return Object.keys(games).every(function(name) {
                 return s.byGame[name] && s.byGame[name].wins >= 1;
@@ -1735,7 +1385,7 @@ function renderHistory() {
             '<div class="history-main">' +
                 '<b>' + game.answer + '</b>' +
                 '<p>' + (game.isDaily ? "📅 Daily · " : "") +
-                    GAME_ICONS[game.gameName] + ' ' + game.gameName +
+                    (GAME_ICONS[game.gameName] || "🎲") + ' ' + game.gameName +
                     ' · ' + (game.won ? game.attempts + "/6" : "X/6") +
                     ' · ' + shortDate + '</p>' +
             '</div>' +
@@ -1806,7 +1456,60 @@ function showToast(message) {
 
 
 // =====================================================
-// 23. WHEN THE WEBSITE OPENS
+// 23. GAME CARDS (made automatically from mysteries.js)
+// =====================================================
+
+function renderGameCards() {
+
+    const grid = document.getElementById("gameGrid");
+    grid.innerHTML = "";
+
+    const gameNames = Object.keys(games);
+
+    gameNames.forEach(function(gameName, i) {
+
+        const game = games[gameName];
+
+        const card = document.createElement("div");
+        card.className = "game-card";
+        card.style.background = game.color;
+
+        const number = document.createElement("div");
+        number.className = "card-number";
+        number.textContent =
+            String(i + 1).padStart(2, "0") + " / " + gameName.toUpperCase();
+
+        const icon = document.createElement("div");
+        icon.className = "card-icon";
+        icon.textContent = game.icon;
+
+        const title = document.createElement("h3");
+        title.textContent = gameName;
+
+        const tagline = document.createElement("p");
+        tagline.textContent = game.tagline;
+
+        const count = document.createElement("div");
+        count.className = "card-count";
+        count.textContent = game.mysteries.length + " MYSTERIES";
+
+        const button = document.createElement("button");
+        button.textContent = "PLAY NOW ↗";
+        button.addEventListener("click", function() {
+            selectGame(gameName);
+        });
+
+        card.append(number, icon, title, tagline, count, button);
+        grid.appendChild(card);
+    });
+
+    document.getElementById("gameCount").textContent =
+        String(gameNames.length).padStart(2, "0") + " GAMES + DAILY MYSTERY";
+}
+
+
+// =====================================================
+// 24. WHEN THE WEBSITE OPENS
 // =====================================================
 
 // moves today's old Daily result into the new calendar
@@ -1827,6 +1530,7 @@ function showToast(message) {
     }
 })();
 
+renderGameCards();
 renderStatistics();
 renderDaily();
 renderProfileLink();

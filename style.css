@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap');
 
 * {
@@ -1485,6 +1486,43 @@ footer .made-by {
     }
 
     .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================================
+   MORE GAMES: 3 cards per row on big screens
+   ===================================================== */
+
+.game-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.game-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card p {
+    flex: 1;
+}
+
+.card-count {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin: -12px 0 18px;
+    opacity: 0.6;
+}
+
+@media (max-width: 1000px) {
+    .game-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .game-grid {
         grid-template-columns: 1fr;
     }
 }
