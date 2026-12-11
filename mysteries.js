@@ -4,6 +4,7 @@
 //   find the game below, copy one { answer, accepted, clues } block,
 //   paste it into the same list and change the texts.
 //   - "accepted": every way of writing the answer, in small letters
+//   - "level": "easy", "medium" or "hard"
 //   - "clues": exactly 6, from the hardest to the easiest
 //
 // HOW TO ADD A NEW GAME:
@@ -27,6 +28,7 @@ const games = {
         mysteries: [
             {
                 answer: "The Weeknd",
+                level: "hard",
                 accepted: ["the weeknd", "weeknd", "abel tesfaye"],
                 clues: [
                     "I was born in Toronto in 1990 to parents who emigrated from Ethiopia.",
@@ -40,6 +42,7 @@ const games = {
 
             {
                 answer: "Taylor Swift",
+                level: "easy",
                 accepted: ["taylor swift", "swift"],
                 clues: [
                     "I was born in Pennsylvania in 1989 and grew up on a Christmas tree farm.",
@@ -53,6 +56,7 @@ const games = {
 
             {
                 answer: "Billie Eilish",
+                level: "medium",
                 accepted: ["billie eilish", "billie", "eilish"],
                 clues: [
                     "I was born in Los Angeles in 2001 and was homeschooled.",
@@ -66,6 +70,7 @@ const games = {
 
             {
                 answer: "Drake",
+                level: "medium",
                 accepted: ["drake", "aubrey graham", "drizzy"],
                 clues: [
                     "I was born in Toronto in 1986.",
@@ -79,6 +84,7 @@ const games = {
 
             {
                 answer: "Rihanna",
+                level: "easy",
                 accepted: ["rihanna", "robyn rihanna fenty", "robyn fenty", "riri"],
                 clues: [
                     "I was born in 1988 on a Caribbean island.",
@@ -92,6 +98,7 @@ const games = {
 
             {
                 answer: "Michael Jackson",
+                level: "easy",
                 accepted: ["michael jackson", "jackson", "mj"],
                 clues: [
                     "I was born in Gary, Indiana, in 1958, the eighth of ten children.",
@@ -105,6 +112,7 @@ const games = {
 
             {
                 answer: "Beyoncé",
+                level: "medium",
                 accepted: ["beyonce", "beyonce knowles", "queen bey"],
                 clues: [
                     "I was born in Houston, Texas, in 1981.",
@@ -118,6 +126,7 @@ const games = {
 
             {
                 answer: "BTS",
+                level: "medium",
                 accepted: ["bts", "bangtan boys", "bangtan sonyeondan", "bangtan"],
                 clues: [
                     "We are a seven-member music group.",
@@ -131,6 +140,7 @@ const games = {
 
             {
                 answer: "BLACKPINK",
+                level: "medium",
                 accepted: ["blackpink", "black pink"],
                 clues: [
                     "We are a four-member girl group.",
@@ -144,6 +154,7 @@ const games = {
 
             {
                 answer: "Shakira",
+                level: "easy",
                 accepted: ["shakira", "shakira mebarak"],
                 clues: [
                     "I was born in 1977 in a coastal city in South America.",
@@ -157,6 +168,7 @@ const games = {
 
             {
                 answer: "Bad Bunny",
+                level: "hard",
                 accepted: ["bad bunny", "benito antonio martinez ocasio", "benito martinez"],
                 clues: [
                     "I was born in Puerto Rico in 1994.",
@@ -170,6 +182,7 @@ const games = {
 
             {
                 answer: "Bob Marley",
+                level: "hard",
                 accepted: ["bob marley", "marley", "robert nesta marley"],
                 clues: [
                     "I was born in 1945 in the small Jamaican village of Nine Mile.",
@@ -183,6 +196,7 @@ const games = {
 
             {
                 answer: "Elvis Presley",
+                level: "hard",
                 accepted: ["elvis presley", "elvis", "presley"],
                 clues: [
                     "I was born in Tupelo, Mississippi, in 1935.",
@@ -196,6 +210,7 @@ const games = {
 
             {
                 answer: "The Beatles",
+                level: "easy",
                 accepted: ["the beatles", "beatles"],
                 clues: [
                     "We were a four-member band formed in Liverpool in 1960.",
@@ -209,6 +224,7 @@ const games = {
 
             {
                 answer: "Queen",
+                level: "hard",
                 accepted: ["queen"],
                 clues: [
                     "We were a British rock band formed in London in 1970.",
@@ -222,6 +238,7 @@ const games = {
 
             {
                 answer: "Adele",
+                level: "medium",
                 accepted: ["adele", "adele adkins"],
                 clues: [
                     "I was born in Tottenham, London, in 1988.",
@@ -235,6 +252,7 @@ const games = {
 
             {
                 answer: "Ed Sheeran",
+                level: "easy",
                 accepted: ["ed sheeran", "sheeran", "edward sheeran"],
                 clues: [
                     "I was born in 1991 and grew up in Suffolk, England.",
@@ -248,6 +266,7 @@ const games = {
 
             {
                 answer: "Bruno Mars",
+                level: "easy",
                 accepted: ["bruno mars", "peter hernandez", "peter gene hernandez"],
                 clues: [
                     "I was born in Honolulu, Hawaii, in 1985.",
@@ -261,6 +280,7 @@ const games = {
 
             {
                 answer: "Eminem",
+                level: "medium",
                 accepted: ["eminem", "marshall mathers", "slim shady"],
                 clues: [
                     "I was born in Missouri in 1972 but grew up mostly in Detroit.",
@@ -274,6 +294,7 @@ const games = {
 
             {
                 answer: "ABBA",
+                level: "hard",
                 accepted: ["abba"],
                 clues: [
                     "We were a pop group from Stockholm, formed in the early 1970s.",
@@ -300,6 +321,7 @@ const games = {
         mysteries: [
             {
                 answer: "Nike",
+                level: "easy",
                 accepted: ["nike", "nike inc"],
                 clues: [
                     "I am one of the biggest sportswear brands in the world.",
@@ -313,6 +335,7 @@ const games = {
 
             {
                 answer: "Apple",
+                level: "easy",
                 accepted: ["apple", "apple inc"],
                 clues: [
                     "I am a technology company from California.",
@@ -326,6 +349,7 @@ const games = {
 
             {
                 answer: "Starbucks",
+                level: "medium",
                 accepted: ["starbucks", "starbucks coffee"],
                 clues: [
                     "You can find me in almost every big city.",
@@ -339,6 +363,7 @@ const games = {
 
             {
                 answer: "McDonald's",
+                level: "easy",
                 accepted: ["mcdonald's", "mcdonalds", "mcdonald", "macdonalds", "mcd", "mcdo", "maccas"],
                 clues: [
                     "I am one of the biggest restaurant chains in the world.",
@@ -352,6 +377,7 @@ const games = {
 
             {
                 answer: "Chanel",
+                level: "hard",
                 accepted: ["chanel"],
                 clues: [
                     "I am a luxury fashion house from France.",
@@ -365,6 +391,7 @@ const games = {
 
             {
                 answer: "Coca-Cola",
+                level: "easy",
                 accepted: ["coca-cola", "coca cola", "cocacola", "coke", "coca"],
                 clues: [
                     "I was created by a pharmacist in Atlanta, USA, in 1886.",
@@ -378,6 +405,7 @@ const games = {
 
             {
                 answer: "IKEA",
+                level: "hard",
                 accepted: ["ikea"],
                 clues: [
                     "I was founded in Sweden in 1943.",
@@ -391,6 +419,7 @@ const games = {
 
             {
                 answer: "LEGO",
+                level: "medium",
                 accepted: ["lego", "legos", "lego group"],
                 clues: [
                     "I am a family-owned company from Denmark.",
@@ -404,6 +433,7 @@ const games = {
 
             {
                 answer: "Google",
+                level: "easy",
                 accepted: ["google", "google llc", "alphabet"],
                 clues: [
                     "I was founded by two Stanford students in 1998.",
@@ -417,6 +447,7 @@ const games = {
 
             {
                 answer: "Samsung",
+                level: "medium",
                 accepted: ["samsung", "samsung electronics"],
                 clues: [
                     "I started in 1938 as a small trading company.",
@@ -430,6 +461,7 @@ const games = {
 
             {
                 answer: "Disney",
+                level: "medium",
                 accepted: ["disney", "walt disney", "the walt disney company", "walt disney company"],
                 clues: [
                     "I was founded in Hollywood in 1923 by two brothers.",
@@ -443,6 +475,7 @@ const games = {
 
             {
                 answer: "Adidas",
+                level: "medium",
                 accepted: ["adidas"],
                 clues: [
                     "I am a sportswear company from Germany.",
@@ -456,6 +489,7 @@ const games = {
 
             {
                 answer: "Toyota",
+                level: "hard",
                 accepted: ["toyota", "toyota motor"],
                 clues: [
                     "I started as a company making weaving looms.",
@@ -469,6 +503,7 @@ const games = {
 
             {
                 answer: "Ferrari",
+                level: "hard",
                 accepted: ["ferrari"],
                 clues: [
                     "I was founded in Maranello, Italy.",
@@ -482,6 +517,7 @@ const games = {
 
             {
                 answer: "Netflix",
+                level: "easy",
                 accepted: ["netflix"],
                 clues: [
                     "I was founded in California in 1997.",
@@ -495,6 +531,7 @@ const games = {
 
             {
                 answer: "Louis Vuitton",
+                level: "hard",
                 accepted: ["louis vuitton", "lv", "louis vitton", "vuitton"],
                 clues: [
                     "I started in Paris in 1854 as a maker of travel trunks.",
@@ -508,6 +545,7 @@ const games = {
 
             {
                 answer: "Red Bull",
+                level: "hard",
                 accepted: ["red bull", "redbull"],
                 clues: [
                     "I was inspired by a Thai drink called Krating Daeng.",
@@ -521,6 +559,7 @@ const games = {
 
             {
                 answer: "KFC",
+                level: "medium",
                 accepted: ["kfc", "kentucky fried chicken"],
                 clues: [
                     "I am a fast-food chain from the USA.",
@@ -534,6 +573,7 @@ const games = {
 
             {
                 answer: "Amazon",
+                level: "medium",
                 accepted: ["amazon", "amazon.com", "amazon com"],
                 clues: [
                     "I was founded in 1994 by Jeff Bezos.",
@@ -547,6 +587,7 @@ const games = {
 
             {
                 answer: "Instagram",
+                level: "easy",
                 accepted: ["instagram", "insta", "ig"],
                 clues: [
                     "I was launched in 2010 and was bought by Facebook in 2012.",
@@ -573,6 +614,7 @@ const games = {
         mysteries: [
             {
                 answer: "Umbrella",
+                level: "easy",
                 accepted: ["umbrella", "an umbrella", "umbrellas", "brolly"],
                 clues: [
                     "Most of the time I just wait quietly by the door.",
@@ -586,6 +628,7 @@ const games = {
 
             {
                 answer: "Clock",
+                level: "easy",
                 accepted: ["clock", "a clock", "watch", "wall clock", "alarm clock"],
                 clues: [
                     "I work all day and all night without a break.",
@@ -599,6 +642,7 @@ const games = {
 
             {
                 answer: "Candle",
+                level: "medium",
                 accepted: ["candle", "a candle", "candles"],
                 clues: [
                     "I bring a cosy mood to a room.",
@@ -612,6 +656,7 @@ const games = {
 
             {
                 answer: "Mirror",
+                level: "easy",
                 accepted: ["mirror", "a mirror", "looking glass"],
                 clues: [
                     "I show you everything, but I keep nothing.",
@@ -625,6 +670,7 @@ const games = {
 
             {
                 answer: "Key",
+                level: "easy",
                 accepted: ["key", "a key", "keys"],
                 clues: [
                     "I am small and very easy to lose.",
@@ -638,6 +684,7 @@ const games = {
 
             {
                 answer: "Scissors",
+                level: "medium",
                 accepted: ["scissors", "a pair of scissors", "pair of scissors", "scissor"],
                 clues: [
                     "I always come as a pair, even though I'm one thing.",
@@ -651,6 +698,7 @@ const games = {
 
             {
                 answer: "Comb",
+                level: "hard",
                 accepted: ["comb", "a comb", "hair comb"],
                 clues: [
                     "I have many teeth, but I never eat.",
@@ -664,6 +712,7 @@ const games = {
 
             {
                 answer: "Toothbrush",
+                level: "easy",
                 accepted: ["toothbrush", "a toothbrush", "tooth brush", "electric toothbrush"],
                 clues: [
                     "I live in the bathroom, often standing in a cup.",
@@ -677,6 +726,7 @@ const games = {
 
             {
                 answer: "Pillow",
+                level: "easy",
                 accepted: ["pillow", "a pillow", "pillows", "cushion"],
                 clues: [
                     "I spend every night with you, but I never talk.",
@@ -690,6 +740,7 @@ const games = {
 
             {
                 answer: "Book",
+                level: "medium",
                 accepted: ["book", "a book", "books", "novel"],
                 clues: [
                     "I can take you to another world without moving.",
@@ -703,6 +754,7 @@ const games = {
 
             {
                 answer: "Sponge",
+                level: "hard",
                 accepted: ["sponge", "a sponge", "kitchen sponge"],
                 clues: [
                     "I'm full of holes, but I can still hold water.",
@@ -716,6 +768,7 @@ const games = {
 
             {
                 answer: "Backpack",
+                level: "medium",
                 accepted: ["backpack", "a backpack", "rucksack", "schoolbag", "school bag", "knapsack"],
                 clues: [
                     "I go almost everywhere with you, but I never walk on my own.",
@@ -729,6 +782,7 @@ const games = {
 
             {
                 answer: "Ladder",
+                level: "hard",
                 accepted: ["ladder", "a ladder", "stepladder", "step ladder"],
                 clues: [
                     "Some people think walking under me brings bad luck.",
@@ -742,6 +796,7 @@ const games = {
 
             {
                 answer: "Needle",
+                level: "hard",
                 accepted: ["needle", "a needle", "sewing needle"],
                 clues: [
                     "I have an eye, but I cannot see.",
@@ -755,6 +810,7 @@ const games = {
 
             {
                 answer: "Pencil",
+                level: "medium",
                 accepted: ["pencil", "a pencil", "pencils"],
                 clues: [
                     "I get shorter the more you use me.",
@@ -768,6 +824,7 @@ const games = {
 
             {
                 answer: "Towel",
+                level: "medium",
                 accepted: ["towel", "a towel", "towels", "bath towel"],
                 clues: [
                     "The more I dry, the wetter I get.",
@@ -781,6 +838,7 @@ const games = {
 
             {
                 answer: "Map",
+                level: "hard",
                 accepted: ["map", "a map", "maps", "atlas"],
                 clues: [
                     "I have cities, but no houses, and rivers, but no water.",
@@ -794,6 +852,7 @@ const games = {
 
             {
                 answer: "Coin",
+                level: "medium",
                 accepted: ["coin", "a coin", "coins"],
                 clues: [
                     "I have a head and a tail, but no body.",
@@ -807,6 +866,7 @@ const games = {
 
             {
                 answer: "Envelope",
+                level: "hard",
                 accepted: ["envelope", "an envelope", "envelopes"],
                 clues: [
                     "I keep secrets, but only until someone tears me open.",
@@ -820,6 +880,7 @@ const games = {
 
             {
                 answer: "Shoe",
+                level: "easy",
                 accepted: ["shoe", "shoes", "a shoe", "sneaker", "sneakers", "trainers"],
                 clues: [
                     "I have a tongue, but I can't taste anything.",
@@ -846,6 +907,7 @@ const games = {
         mysteries: [
             {
                 answer: "Saturn",
+                level: "hard",
                 accepted: ["saturn", "planet saturn"],
                 clues: [
                     "I was named after a Roman god of farming and time.",
@@ -859,6 +921,7 @@ const games = {
 
             {
                 answer: "Mars",
+                level: "medium",
                 accepted: ["mars", "planet mars"],
                 clues: [
                     "I have two small moons called Phobos and Deimos.",
@@ -872,6 +935,7 @@ const games = {
 
             {
                 answer: "Gold",
+                level: "medium",
                 accepted: ["gold", "au"],
                 clues: [
                     "I am a chemical element with atomic number 79.",
@@ -885,6 +949,7 @@ const games = {
 
             {
                 answer: "Oxygen",
+                level: "hard",
                 accepted: ["oxygen", "o2"],
                 clues: [
                     "I am a chemical element with atomic number 8.",
@@ -898,6 +963,7 @@ const games = {
 
             {
                 answer: "Piano",
+                level: "easy",
                 accepted: ["piano", "the piano", "pianoforte", "grand piano"],
                 clues: [
                     "I was invented in Italy around 1700 by Bartolomeo Cristofori.",
@@ -911,6 +977,7 @@ const games = {
 
             {
                 answer: "Violin",
+                level: "hard",
                 accepted: ["violin", "the violin", "fiddle", "violins"],
                 clues: [
                     "I developed in Italy in the 1500s.",
@@ -924,6 +991,7 @@ const games = {
 
             {
                 answer: "Guitar",
+                level: "easy",
                 accepted: ["guitar", "the guitar", "guitars", "electric guitar", "acoustic guitar"],
                 clues: [
                     "My modern shape developed in Spain.",
@@ -937,6 +1005,7 @@ const games = {
 
             {
                 answer: "Spanish",
+                level: "hard",
                 accepted: ["spanish", "spanish language", "castilian", "espanol", "español"],
                 clues: [
                     "I developed from Latin on the Iberian Peninsula.",
@@ -950,6 +1019,7 @@ const games = {
 
             {
                 answer: "Football",
+                level: "easy",
                 accepted: ["football", "soccer", "association football", "the football"],
                 clues: [
                     "My modern rules were written in England in 1863.",
@@ -963,6 +1033,7 @@ const games = {
 
             {
                 answer: "Basketball",
+                level: "medium",
                 accepted: ["basketball", "the basketball"],
                 clues: [
                     "I was invented in 1891 by a Canadian teacher, James Naismith.",
@@ -976,6 +1047,7 @@ const games = {
 
             {
                 answer: "Heart",
+                level: "easy",
                 accepted: ["heart", "the heart", "human heart"],
                 clues: [
                     "I am about the size of your fist.",
@@ -989,6 +1061,7 @@ const games = {
 
             {
                 answer: "Brain",
+                level: "medium",
                 accepted: ["brain", "the brain", "human brain"],
                 clues: [
                     "I use about a fifth of your body's energy.",
@@ -1002,6 +1075,7 @@ const games = {
 
             {
                 answer: "Rainbow",
+                level: "easy",
                 accepted: ["rainbow", "a rainbow", "the rainbow", "rainbows"],
                 clues: [
                     "I appear opposite the Sun in the sky.",
@@ -1015,6 +1089,7 @@ const games = {
 
             {
                 answer: "Tornado",
+                level: "hard",
                 accepted: ["tornado", "tornadoes", "tornados", "a tornado", "twister"],
                 clues: [
                     "I am one of nature's most violent weather events.",
@@ -1028,6 +1103,7 @@ const games = {
 
             {
                 answer: "Diamond",
+                level: "easy",
                 accepted: ["diamond", "diamonds", "a diamond"],
                 clues: [
                     "I form deep underground under huge heat and pressure.",
@@ -1041,6 +1117,7 @@ const games = {
 
             {
                 answer: "Pacific Ocean",
+                level: "medium",
                 accepted: ["pacific ocean", "pacific", "the pacific", "the pacific ocean"],
                 clues: [
                     "I cover about a third of the Earth's surface.",
@@ -1054,6 +1131,7 @@ const games = {
 
             {
                 answer: "Sahara",
+                level: "hard",
                 accepted: ["sahara", "sahara desert", "the sahara", "the sahara desert"],
                 clues: [
                     "Thousands of years ago, I was green with lakes and grass.",
@@ -1067,6 +1145,7 @@ const games = {
 
             {
                 answer: "Moon",
+                level: "easy",
                 accepted: ["moon", "the moon", "luna"],
                 clues: [
                     "I probably formed after a huge collision with the young Earth.",
@@ -1080,6 +1159,7 @@ const games = {
 
             {
                 answer: "Chess",
+                level: "medium",
                 accepted: ["chess", "the game of chess"],
                 clues: [
                     "I probably came from an Indian game called chaturanga.",
@@ -1093,6 +1173,7 @@ const games = {
 
             {
                 answer: "Olympic Games",
+                level: "medium",
                 accepted: ["olympic games", "olympics", "the olympics", "the olympic games"],
                 clues: [
                     "My ancient version began in Greece in 776 BC.",
@@ -1119,6 +1200,7 @@ const games = {
         mysteries: [
             {
                 answer: "Japan",
+                level: "easy",
                 accepted: ["japan", "nippon", "nihon"],
                 clues: [
                     "I am an island nation in the Pacific Ocean.",
@@ -1132,6 +1214,7 @@ const games = {
 
             {
                 answer: "Italy",
+                level: "easy",
                 accepted: ["italy", "italia"],
                 clues: [
                     "I am a country in Southern Europe.",
@@ -1145,6 +1228,7 @@ const games = {
 
             {
                 answer: "Egypt",
+                level: "easy",
                 accepted: ["egypt"],
                 clues: [
                     "I am a country in Africa.",
@@ -1158,6 +1242,7 @@ const games = {
 
             {
                 answer: "Brazil",
+                level: "easy",
                 accepted: ["brazil", "brasil"],
                 clues: [
                     "I am the largest country in South America.",
@@ -1171,6 +1256,7 @@ const games = {
 
             {
                 answer: "Kazakhstan",
+                level: "hard",
                 accepted: ["kazakhstan", "kazakstan", "qazaqstan"],
                 clues: [
                     "I am a country in Central Asia.",
@@ -1184,6 +1270,7 @@ const games = {
 
             {
                 answer: "Malaysia",
+                level: "medium",
                 accepted: ["malaysia"],
                 clues: [
                     "I am a country in Southeast Asia.",
@@ -1197,6 +1284,7 @@ const games = {
 
             {
                 answer: "India",
+                level: "easy",
                 accepted: ["india", "bharat"],
                 clues: [
                     "I am a country in South Asia.",
@@ -1210,6 +1298,7 @@ const games = {
 
             {
                 answer: "Thailand",
+                level: "medium",
                 accepted: ["thailand", "siam"],
                 clues: [
                     "I am a country in Southeast Asia.",
@@ -1223,6 +1312,7 @@ const games = {
 
             {
                 answer: "France",
+                level: "easy",
                 accepted: ["france"],
                 clues: [
                     "I am a country in Western Europe.",
@@ -1236,6 +1326,7 @@ const games = {
 
             {
                 answer: "Spain",
+                level: "medium",
                 accepted: ["spain", "espana"],
                 clues: [
                     "I share a peninsula in Europe with one neighbour.",
@@ -1249,6 +1340,7 @@ const games = {
 
             {
                 answer: "Greece",
+                level: "medium",
                 accepted: ["greece", "hellas"],
                 clues: [
                     "I am a country in Southern Europe.",
@@ -1262,6 +1354,7 @@ const games = {
 
             {
                 answer: "Netherlands",
+                level: "hard",
                 accepted: ["netherlands", "the netherlands", "holland"],
                 clues: [
                     "I am a small country in Western Europe.",
@@ -1275,6 +1368,7 @@ const games = {
 
             {
                 answer: "Kenya",
+                level: "hard",
                 accepted: ["kenya"],
                 clues: [
                     "I am a country in East Africa.",
@@ -1288,6 +1382,7 @@ const games = {
 
             {
                 answer: "Morocco",
+                level: "hard",
                 accepted: ["morocco", "marocco", "maroc"],
                 clues: [
                     "I am a country in North Africa.",
@@ -1301,6 +1396,7 @@ const games = {
 
             {
                 answer: "South Africa",
+                level: "medium",
                 accepted: ["south africa", "rsa"],
                 clues: [
                     "I sit at the very southern tip of a continent.",
@@ -1314,6 +1410,7 @@ const games = {
 
             {
                 answer: "Canada",
+                level: "medium",
                 accepted: ["canada"],
                 clues: [
                     "I am a country in North America.",
@@ -1327,6 +1424,7 @@ const games = {
 
             {
                 answer: "Mexico",
+                level: "medium",
                 accepted: ["mexico"],
                 clues: [
                     "I am a country in North America.",
@@ -1340,6 +1438,7 @@ const games = {
 
             {
                 answer: "Peru",
+                level: "hard",
                 accepted: ["peru"],
                 clues: [
                     "I am a country in South America.",
@@ -1353,6 +1452,7 @@ const games = {
 
             {
                 answer: "Australia",
+                level: "easy",
                 accepted: ["australia"],
                 clues: [
                     "I am a country in the Southern Hemisphere.",
@@ -1366,6 +1466,7 @@ const games = {
 
             {
                 answer: "New Zealand",
+                level: "hard",
                 accepted: ["new zealand", "newzealand", "aotearoa", "nz"],
                 clues: [
                     "I am an island country in the Pacific Ocean.",
@@ -1392,6 +1493,7 @@ const games = {
         mysteries: [
             {
                 answer: "Titanic",
+                level: "easy",
                 accepted: ["titanic"],
                 clues: [
                     "I am a 1997 film that was one of the most expensive ever made at the time.",
@@ -1405,6 +1507,7 @@ const games = {
 
             {
                 answer: "Harry Potter",
+                level: "easy",
                 accepted: ["harry potter", "harry potter films"],
                 clues: [
                     "I am a series of eight films released between 2001 and 2011.",
@@ -1418,6 +1521,7 @@ const games = {
 
             {
                 answer: "The Lion King",
+                level: "easy",
                 accepted: ["the lion king", "lion king"],
                 clues: [
                     "I'm a 1994 animated film.",
@@ -1431,6 +1535,7 @@ const games = {
 
             {
                 answer: "Friends",
+                level: "medium",
                 accepted: ["friends"],
                 clues: [
                     "I'm an American sitcom that ran for ten seasons from 1994 to 2004.",
@@ -1444,6 +1549,7 @@ const games = {
 
             {
                 answer: "Game of Thrones",
+                level: "medium",
                 accepted: ["game of thrones"],
                 clues: [
                     "I'm an HBO series that ran from 2011 to 2019.",
@@ -1457,6 +1563,7 @@ const games = {
 
             {
                 answer: "Stranger Things",
+                level: "medium",
                 accepted: ["stranger things"],
                 clues: [
                     "I'm a Netflix series first released in 2016.",
@@ -1470,6 +1577,7 @@ const games = {
 
             {
                 answer: "Breaking Bad",
+                level: "hard",
                 accepted: ["breaking bad"],
                 clues: [
                     "I'm an American TV drama that aired from 2008 to 2013.",
@@ -1483,6 +1591,7 @@ const games = {
 
             {
                 answer: "Squid Game",
+                level: "medium",
                 accepted: ["squid game"],
                 clues: [
                     "I'm a South Korean series released in 2021.",
@@ -1496,6 +1605,7 @@ const games = {
 
             {
                 answer: "Avatar",
+                level: "medium",
                 accepted: ["avatar"],
                 clues: [
                     "I'm a 2009 science-fiction film.",
@@ -1509,6 +1619,7 @@ const games = {
 
             {
                 answer: "Frozen",
+                level: "easy",
                 accepted: ["frozen"],
                 clues: [
                     "I'm a 2013 Disney animated film.",
@@ -1522,6 +1633,7 @@ const games = {
 
             {
                 answer: "Star Wars",
+                level: "easy",
                 accepted: ["star wars"],
                 clues: [
                     "I'm a film saga that began in 1977.",
@@ -1535,6 +1647,7 @@ const games = {
 
             {
                 answer: "The Godfather",
+                level: "hard",
                 accepted: ["the godfather", "godfather"],
                 clues: [
                     "I'm a 1972 crime film based on a novel by Mario Puzo.",
@@ -1548,6 +1661,7 @@ const games = {
 
             {
                 answer: "Spirited Away",
+                level: "hard",
                 accepted: ["spirited away"],
                 clues: [
                     "I'm a 2001 animated film from Japan.",
@@ -1561,6 +1675,7 @@ const games = {
 
             {
                 answer: "The Simpsons",
+                level: "medium",
                 accepted: ["the simpsons", "simpsons"],
                 clues: [
                     "I'm an animated TV series that began in 1989.",
@@ -1574,6 +1689,7 @@ const games = {
 
             {
                 answer: "Jurassic Park",
+                level: "hard",
                 accepted: ["jurassic park"],
                 clues: [
                     "I'm a 1993 film directed by Steven Spielberg.",
@@ -1587,6 +1703,7 @@ const games = {
 
             {
                 answer: "Money Heist",
+                level: "hard",
                 accepted: ["money heist", "la casa de papel", "casa de papel"],
                 clues: [
                     "I'm a Spanish series first broadcast in 2017.",
@@ -1600,6 +1717,7 @@ const games = {
 
             {
                 answer: "The Office",
+                level: "hard",
                 accepted: ["the office", "office"],
                 clues: [
                     "I'm an American mockumentary sitcom that ran from 2005 to 2013.",
@@ -1613,6 +1731,7 @@ const games = {
 
             {
                 answer: "Toy Story",
+                level: "easy",
                 accepted: ["toy story"],
                 clues: [
                     "I'm a film released in 1995.",
@@ -1626,6 +1745,7 @@ const games = {
 
             {
                 answer: "Avengers: Endgame",
+                level: "medium",
                 accepted: ["avengers endgame", "endgame", "the avengers endgame"],
                 clues: [
                     "I'm a 2019 superhero film.",
@@ -1639,6 +1759,7 @@ const games = {
 
             {
                 answer: "Shrek",
+                level: "easy",
                 accepted: ["shrek"],
                 clues: [
                     "I'm a 2001 animated film.",
@@ -1665,6 +1786,7 @@ const games = {
         mysteries: [
             {
                 answer: "Lionel Messi",
+                level: "easy",
                 accepted: ["lionel messi", "messi", "leo messi"],
                 clues: [
                     "I was born in Rosario, Argentina, in 1987.",
@@ -1678,6 +1800,7 @@ const games = {
 
             {
                 answer: "Cristiano Ronaldo",
+                level: "easy",
                 accepted: ["cristiano ronaldo", "ronaldo", "cristiano", "cr7"],
                 clues: [
                     "I was born in 1985 on the Portuguese island of Madeira.",
@@ -1691,6 +1814,7 @@ const games = {
 
             {
                 answer: "Serena Williams",
+                level: "easy",
                 accepted: ["serena williams", "serena"],
                 clues: [
                     "I was born in Michigan in 1981 and learned my sport on public courts in Compton.",
@@ -1704,6 +1828,7 @@ const games = {
 
             {
                 answer: "Usain Bolt",
+                level: "easy",
                 accepted: ["usain bolt", "bolt", "usain"],
                 clues: [
                     "I was born in rural Jamaica in 1986.",
@@ -1717,6 +1842,7 @@ const games = {
 
             {
                 answer: "Michael Jordan",
+                level: "easy",
                 accepted: ["michael jordan", "jordan", "mj"],
                 clues: [
                     "I was born in Brooklyn in 1963 and grew up in North Carolina.",
@@ -1730,6 +1856,7 @@ const games = {
 
             {
                 answer: "Muhammad Ali",
+                level: "medium",
                 accepted: ["muhammad ali", "ali", "cassius clay", "mohammed ali", "mohammad ali"],
                 clues: [
                     "I was born in Louisville, Kentucky, in 1942.",
@@ -1743,6 +1870,7 @@ const games = {
 
             {
                 answer: "Roger Federer",
+                level: "easy",
                 accepted: ["roger federer", "federer"],
                 clues: [
                     "I was born in Basel in 1981.",
@@ -1756,6 +1884,7 @@ const games = {
 
             {
                 answer: "Simone Biles",
+                level: "medium",
                 accepted: ["simone biles", "biles", "simone"],
                 clues: [
                     "I was born in Ohio in 1997 and raised in Texas by my grandparents.",
@@ -1769,6 +1898,7 @@ const games = {
 
             {
                 answer: "Pelé",
+                level: "medium",
                 accepted: ["pele", "edson arantes do nascimento", "edson"],
                 clues: [
                     "I was born in Três Corações in 1940.",
@@ -1782,6 +1912,7 @@ const games = {
 
             {
                 answer: "Lewis Hamilton",
+                level: "medium",
                 accepted: ["lewis hamilton", "hamilton"],
                 clues: [
                     "I was born in Stevenage, England, in 1985.",
@@ -1795,6 +1926,7 @@ const games = {
 
             {
                 answer: "Tiger Woods",
+                level: "hard",
                 accepted: ["tiger woods", "tiger", "woods", "eldrick woods"],
                 clues: [
                     "I was born in California in 1975.",
@@ -1808,6 +1940,7 @@ const games = {
 
             {
                 answer: "Rafael Nadal",
+                level: "medium",
                 accepted: ["rafael nadal", "nadal", "rafa nadal", "rafa"],
                 clues: [
                     "I was born on the Spanish island of Mallorca in 1986.",
@@ -1821,6 +1954,7 @@ const games = {
 
             {
                 answer: "LeBron James",
+                level: "easy",
                 accepted: ["lebron james", "lebron", "king james"],
                 clues: [
                     "I was born in Akron, Ohio, in 1984.",
@@ -1834,6 +1968,7 @@ const games = {
 
             {
                 answer: "Michael Phelps",
+                level: "medium",
                 accepted: ["michael phelps", "phelps"],
                 clues: [
                     "I was born in Baltimore in 1985.",
@@ -1847,6 +1982,7 @@ const games = {
 
             {
                 answer: "Naomi Osaka",
+                level: "hard",
                 accepted: ["naomi osaka", "osaka"],
                 clues: [
                     "I was born in Japan in 1997 to a Japanese mother and a Haitian father.",
@@ -1860,6 +1996,7 @@ const games = {
 
             {
                 answer: "Sachin Tendulkar",
+                level: "hard",
                 accepted: ["sachin tendulkar", "tendulkar", "sachin"],
                 clues: [
                     "I was born in Mumbai in 1973.",
@@ -1873,6 +2010,7 @@ const games = {
 
             {
                 answer: "Mohamed Salah",
+                level: "hard",
                 accepted: ["mohamed salah", "salah", "mo salah", "mohammed salah"],
                 clues: [
                     "I was born in 1992 in a small village in North Africa.",
@@ -1886,6 +2024,7 @@ const games = {
 
             {
                 answer: "Stephen Curry",
+                level: "medium",
                 accepted: ["stephen curry", "curry", "steph curry"],
                 clues: [
                     "I was born in Akron, Ohio, in 1988.",
@@ -1899,6 +2038,7 @@ const games = {
 
             {
                 answer: "Eliud Kipchoge",
+                level: "hard",
                 accepted: ["eliud kipchoge", "kipchoge", "eliud"],
                 clues: [
                     "I was born in Kenya in 1984.",
@@ -1912,6 +2052,7 @@ const games = {
 
             {
                 answer: "Nadia Comăneci",
+                level: "hard",
                 accepted: ["nadia comaneci", "comaneci", "nadia"],
                 clues: [
                     "I was born in Romania in 1961.",
@@ -1938,6 +2079,7 @@ const games = {
         mysteries: [
             {
                 answer: "Elephant",
+                level: "easy",
                 accepted: ["elephant", "an elephant", "elephants"],
                 clues: [
                     "My family is led by the oldest female.",
@@ -1951,6 +2093,7 @@ const games = {
 
             {
                 answer: "Giraffe",
+                level: "easy",
                 accepted: ["giraffe", "a giraffe", "giraffes"],
                 clues: [
                     "My tongue is dark blue-black and about half a metre long.",
@@ -1964,6 +2107,7 @@ const games = {
 
             {
                 answer: "Penguin",
+                level: "easy",
                 accepted: ["penguin", "a penguin", "penguins", "emperor penguin"],
                 clues: [
                     "Almost all of my kind live in the Southern Hemisphere.",
@@ -1977,6 +2121,7 @@ const games = {
 
             {
                 answer: "Kangaroo",
+                level: "easy",
                 accepted: ["kangaroo", "a kangaroo", "kangaroos", "roo"],
                 clues: [
                     "When I'm born, I'm only about the size of a jellybean.",
@@ -1990,6 +2135,7 @@ const games = {
 
             {
                 answer: "Octopus",
+                level: "hard",
                 accepted: ["octopus", "an octopus", "octopuses", "octopi"],
                 clues: [
                     "I have three hearts and blue blood.",
@@ -2003,6 +2149,7 @@ const games = {
 
             {
                 answer: "Owl",
+                level: "medium",
                 accepted: ["owl", "an owl", "owls"],
                 clues: [
                     "A group of us is sometimes called a parliament.",
@@ -2016,6 +2163,7 @@ const games = {
 
             {
                 answer: "Dolphin",
+                level: "medium",
                 accepted: ["dolphin", "a dolphin", "dolphins", "bottlenose dolphin"],
                 clues: [
                     "I sleep with only half of my brain at a time.",
@@ -2029,6 +2177,7 @@ const games = {
 
             {
                 answer: "Panda",
+                level: "easy",
                 accepted: ["panda", "giant panda", "a panda", "pandas"],
                 clues: [
                     "I'm classified as a carnivore, but I almost never eat meat.",
@@ -2042,6 +2191,7 @@ const games = {
 
             {
                 answer: "Camel",
+                level: "medium",
                 accepted: ["camel", "a camel", "camels", "dromedary"],
                 clues: [
                     "I have three eyelids and can close my nostrils.",
@@ -2055,6 +2205,7 @@ const games = {
 
             {
                 answer: "Chameleon",
+                level: "hard",
                 accepted: ["chameleon", "a chameleon", "chameleons"],
                 clues: [
                     "About half of my species live on the island of Madagascar.",
@@ -2068,6 +2219,7 @@ const games = {
 
             {
                 answer: "Koala",
+                level: "medium",
                 accepted: ["koala", "a koala", "koalas", "koala bear"],
                 clues: [
                     "My fingerprints look almost like human fingerprints.",
@@ -2081,6 +2233,7 @@ const games = {
 
             {
                 answer: "Shark",
+                level: "easy",
                 accepted: ["shark", "a shark", "sharks", "great white shark"],
                 clues: [
                     "My ancestors existed before the first trees.",
@@ -2094,6 +2247,7 @@ const games = {
 
             {
                 answer: "Bee",
+                level: "medium",
                 accepted: ["bee", "a bee", "bees", "honeybee", "honey bee", "honeybees"],
                 clues: [
                     "I have five eyes.",
@@ -2107,6 +2261,7 @@ const games = {
 
             {
                 answer: "Zebra",
+                level: "easy",
                 accepted: ["zebra", "a zebra", "zebras"],
                 clues: [
                     "Scientists think my pattern may help keep biting flies away.",
@@ -2120,6 +2275,7 @@ const games = {
 
             {
                 answer: "Flamingo",
+                level: "hard",
                 accepted: ["flamingo", "a flamingo", "flamingos", "flamingoes"],
                 clues: [
                     "What looks like my backward knee is actually my ankle.",
@@ -2133,6 +2289,7 @@ const games = {
 
             {
                 answer: "Orangutan",
+                level: "hard",
                 accepted: ["orangutan", "orang utan", "orangutans", "orangutang", "an orangutan"],
                 clues: [
                     "I build a new nest of leaves to sleep in almost every night.",
@@ -2146,6 +2303,7 @@ const games = {
 
             {
                 answer: "Polar Bear",
+                level: "medium",
                 accepted: ["polar bear", "a polar bear", "polar bears", "ice bear"],
                 clues: [
                     "My skin is black, and my fur isn't really white.",
@@ -2159,6 +2317,7 @@ const games = {
 
             {
                 answer: "Cheetah",
+                level: "medium",
                 accepted: ["cheetah", "a cheetah", "cheetahs"],
                 clues: [
                     "I can't roar, but I can purr and chirp like a bird.",
@@ -2172,6 +2331,7 @@ const games = {
 
             {
                 answer: "Bat",
+                level: "hard",
                 accepted: ["bat", "a bat", "bats", "fruit bat"],
                 clues: [
                     "Some of my kind help pollinate bananas and durians.",
@@ -2185,6 +2345,7 @@ const games = {
 
             {
                 answer: "Sloth",
+                level: "hard",
                 accepted: ["sloth", "a sloth", "sloths"],
                 clues: [
                     "Tiny green algae can grow in my fur.",
@@ -2211,6 +2372,7 @@ const games = {
         mysteries: [
             {
                 answer: "Sushi",
+                level: "easy",
                 accepted: ["sushi", "maki", "nigiri"],
                 clues: [
                     "I began long ago as a way of preserving fish in fermented rice.",
@@ -2224,6 +2386,7 @@ const games = {
 
             {
                 answer: "Paella",
+                level: "medium",
                 accepted: ["paella", "paelia"],
                 clues: [
                     "My name comes from the wide, shallow pan I'm cooked in.",
@@ -2237,6 +2400,7 @@ const games = {
 
             {
                 answer: "Croissant",
+                level: "easy",
                 accepted: ["croissant", "a croissant", "croissants"],
                 clues: [
                     "My ancestor is an Austrian pastry called the kipferl.",
@@ -2250,6 +2414,7 @@ const games = {
 
             {
                 answer: "Plov",
+                level: "hard",
                 accepted: ["plov", "pilaf", "pilau", "palov", "osh", "pilav"],
                 clues: [
                     "UNESCO lists the culture and traditions around me as world heritage.",
@@ -2263,6 +2428,7 @@ const games = {
 
             {
                 answer: "Nasi Lemak",
+                level: "medium",
                 accepted: ["nasi lemak"],
                 clues: [
                     "My name refers to the creamy richness of my main ingredient.",
@@ -2276,6 +2442,7 @@ const games = {
 
             {
                 answer: "Tacos",
+                level: "easy",
                 accepted: ["tacos", "taco", "a taco"],
                 clues: [
                     "One of my popular versions was inspired by Lebanese immigrants' shawarma.",
@@ -2289,6 +2456,7 @@ const games = {
 
             {
                 answer: "Pizza",
+                level: "easy",
                 accepted: ["pizza", "a pizza", "margherita", "pizza margherita"],
                 clues: [
                     "The art of making me in Naples is on UNESCO's heritage list.",
@@ -2302,6 +2470,7 @@ const games = {
 
             {
                 answer: "Ramen",
+                level: "easy",
                 accepted: ["ramen", "ramen noodles"],
                 clues: [
                     "Although I'm famous in Japan, I came there from China.",
@@ -2315,6 +2484,7 @@ const games = {
 
             {
                 answer: "Kimchi",
+                level: "hard",
                 accepted: ["kimchi", "kimchee", "gimchi"],
                 clues: [
                     "Families gather each autumn to make huge batches of me together.",
@@ -2328,6 +2498,7 @@ const games = {
 
             {
                 answer: "Pad Thai",
+                level: "medium",
                 accepted: ["pad thai", "phad thai", "phat thai"],
                 clues: [
                     "A prime minister promoted me in the 1930s-40s as a national dish.",
@@ -2341,6 +2512,7 @@ const games = {
 
             {
                 answer: "Hummus",
+                level: "medium",
                 accepted: ["hummus", "houmous", "humus", "hommus"],
                 clues: [
                     "My name is simply the Arabic word for my main ingredient.",
@@ -2354,6 +2526,7 @@ const games = {
 
             {
                 answer: "Borscht",
+                level: "hard",
                 accepted: ["borscht", "borsch", "borshch", "borsht", "borshch soup"],
                 clues: [
                     "In 2022, UNESCO listed a Ukrainian tradition of cooking me.",
@@ -2367,6 +2540,7 @@ const games = {
 
             {
                 answer: "Fish and Chips",
+                level: "easy",
                 accepted: ["fish and chips", "fish n chips", "fish chips"],
                 clues: [
                     "I was once commonly wrapped in old newspaper.",
@@ -2380,6 +2554,7 @@ const games = {
 
             {
                 answer: "Biryani",
+                level: "medium",
                 accepted: ["biryani", "biriyani", "briyani", "biriani", "beriani"],
                 clues: [
                     "I'm linked to the royal Mughal kitchens.",
@@ -2393,6 +2568,7 @@ const games = {
 
             {
                 answer: "Pho",
+                level: "hard",
                 accepted: ["pho", "pho bo", "pho ga"],
                 clues: [
                     "I became popular in Hanoi in the early 20th century.",
@@ -2406,6 +2582,7 @@ const games = {
 
             {
                 answer: "Goulash",
+                level: "hard",
                 accepted: ["goulash", "gulyas", "gulash", "gulasch"],
                 clues: [
                     "My name comes from a word for cattle herdsmen.",
@@ -2419,6 +2596,7 @@ const games = {
 
             {
                 answer: "Baklava",
+                level: "hard",
                 accepted: ["baklava", "baklawa", "paklava"],
                 clues: [
                     "One Turkish city's version of me has EU protected status.",
@@ -2432,6 +2610,7 @@ const games = {
 
             {
                 answer: "Churros",
+                level: "easy",
                 accepted: ["churros", "churro", "a churro"],
                 clues: [
                     "My ridged shape comes from being piped through a star-shaped nozzle.",
@@ -2445,6 +2624,7 @@ const games = {
 
             {
                 answer: "Peking Duck",
+                level: "medium",
                 accepted: ["peking duck", "beijing duck", "beijing roast duck"],
                 clues: [
                     "Air is pumped under my skin before cooking.",
@@ -2458,6 +2638,7 @@ const games = {
 
             {
                 answer: "Tiramisu",
+                level: "medium",
                 accepted: ["tiramisu", "tiramisù"],
                 clues: [
                     "My name means 'pick me up' in Italian.",
@@ -2484,6 +2665,7 @@ const games = {
         mysteries: [
             {
                 answer: "Eiffel Tower",
+                level: "easy",
                 accepted: ["eiffel tower", "the eiffel tower", "eiffel", "tour eiffel", "la tour eiffel", "eifel tower"],
                 clues: [
                     "I am made of wrought iron.",
@@ -2497,6 +2679,7 @@ const games = {
 
             {
                 answer: "Colosseum",
+                level: "medium",
                 accepted: ["colosseum", "the colosseum", "coliseum", "colosseo", "flavian amphitheatre"],
                 clues: [
                     "I was completed in the year 80 AD.",
@@ -2510,6 +2693,7 @@ const games = {
 
             {
                 answer: "Machu Picchu",
+                level: "hard",
                 accepted: ["machu picchu", "machu pichu", "machupicchu", "machu picchu citadel"],
                 clues: [
                     "I sit high on a mountain ridge, about 2,400 metres up.",
@@ -2523,6 +2707,7 @@ const games = {
 
             {
                 answer: "Petronas Towers",
+                level: "medium",
                 accepted: ["petronas towers", "petronas twin towers", "petronas", "the petronas towers", "klcc"],
                 clues: [
                     "I was finished in the late 1990s.",
@@ -2536,6 +2721,7 @@ const games = {
 
             {
                 answer: "Great Wall",
+                level: "easy",
                 accepted: ["great wall", "the great wall", "great wall of china", "the great wall of china"],
                 clues: [
                     "Parts of me are more than 2,000 years old.",
@@ -2549,6 +2735,7 @@ const games = {
 
             {
                 answer: "Taj Mahal",
+                level: "easy",
                 accepted: ["taj mahal", "the taj mahal", "taj", "tajmahal"],
                 clues: [
                     "I was built in the 17th century.",
@@ -2562,6 +2749,7 @@ const games = {
 
             {
                 answer: "Statue of Liberty",
+                level: "easy",
                 accepted: ["statue of liberty", "the statue of liberty", "lady liberty", "liberty statue", "liberty enlightening the world"],
                 clues: [
                     "I was dedicated in 1886.",
@@ -2575,6 +2763,7 @@ const games = {
 
             {
                 answer: "Big Ben",
+                level: "easy",
                 accepted: ["big ben", "the big ben", "elizabeth tower", "bigben"],
                 clues: [
                     "I was completed in 1859.",
@@ -2588,6 +2777,7 @@ const games = {
 
             {
                 answer: "Sydney Opera House",
+                level: "medium",
                 accepted: ["sydney opera house", "the sydney opera house", "opera house", "sydney opera"],
                 clues: [
                     "I opened in 1973.",
@@ -2601,6 +2791,7 @@ const games = {
 
             {
                 answer: "Christ the Redeemer",
+                level: "hard",
                 accepted: ["christ the redeemer", "cristo redentor", "christ redeemer", "the christ the redeemer", "statue of christ"],
                 clues: [
                     "I was completed in 1931.",
@@ -2614,6 +2805,7 @@ const games = {
 
             {
                 answer: "Pyramids of Giza",
+                level: "easy",
                 accepted: ["pyramids of giza", "the pyramids of giza", "giza pyramids", "great pyramid", "great pyramid of giza", "the pyramids", "pyramids", "giza"],
                 clues: [
                     "I am more than 4,500 years old.",
@@ -2627,6 +2819,7 @@ const games = {
 
             {
                 answer: "Stonehenge",
+                level: "hard",
                 accepted: ["stonehenge", "stone henge", "stonhenge"],
                 clues: [
                     "I was built in stages around 5,000 years ago.",
@@ -2640,6 +2833,7 @@ const games = {
 
             {
                 answer: "Leaning Tower of Pisa",
+                level: "easy",
                 accepted: ["leaning tower of pisa", "the leaning tower of pisa", "tower of pisa", "leaning tower", "pisa tower", "pisa"],
                 clues: [
                     "Building me began in 1173 and took about 200 years.",
@@ -2653,6 +2847,7 @@ const games = {
 
             {
                 answer: "Mount Everest",
+                level: "medium",
                 accepted: ["mount everest", "everest", "mt everest", "mt. everest", "sagarmatha", "chomolungma"],
                 clues: [
                     "I keep growing a few millimetres every year.",
@@ -2666,6 +2861,7 @@ const games = {
 
             {
                 answer: "Grand Canyon",
+                level: "medium",
                 accepted: ["grand canyon", "the grand canyon"],
                 clues: [
                     "My oldest rocks are almost two billion years old.",
@@ -2679,6 +2875,7 @@ const games = {
 
             {
                 answer: "Niagara Falls",
+                level: "hard",
                 accepted: ["niagara falls", "niagara", "the niagara falls", "niagra falls"],
                 clues: [
                     "I was shaped by glaciers at the end of the last Ice Age.",
@@ -2692,6 +2889,7 @@ const games = {
 
             {
                 answer: "Angkor Wat",
+                level: "hard",
                 accepted: ["angkor wat", "angkor", "angkor vat", "ankor wat"],
                 clues: [
                     "I was built in the early 12th century.",
@@ -2705,6 +2903,7 @@ const games = {
 
             {
                 answer: "Burj Khalifa",
+                level: "medium",
                 accepted: ["burj khalifa", "the burj khalifa", "burj dubai", "burj", "burj kalifa"],
                 clues: [
                     "I opened in 2010.",
@@ -2718,6 +2917,7 @@ const games = {
 
             {
                 answer: "Sagrada Familia",
+                level: "hard",
                 accepted: ["sagrada familia", "la sagrada familia", "sagrada família", "sagrada"],
                 clues: [
                     "My construction began in 1882.",
@@ -2731,6 +2931,7 @@ const games = {
 
             {
                 answer: "Golden Gate Bridge",
+                level: "medium",
                 accepted: ["golden gate bridge", "the golden gate bridge", "golden gate"],
                 clues: [
                     "I opened in 1937.",
@@ -2757,6 +2958,7 @@ const games = {
         mysteries: [
             {
                 answer: "Cleopatra",
+                level: "easy",
                 accepted: ["cleopatra", "cleopatra vii"],
                 clues: [
                     "I was born around 69 BC in a city famous for its great library.",
@@ -2770,6 +2972,7 @@ const games = {
 
             {
                 answer: "Albert Einstein",
+                level: "easy",
                 accepted: ["albert einstein", "einstein"],
                 clues: [
                     "I was born in Ulm in 1879 and later gave up my German citizenship.",
@@ -2783,6 +2986,7 @@ const games = {
 
             {
                 answer: "William Shakespeare",
+                level: "easy",
                 accepted: ["william shakespeare", "shakespeare"],
                 clues: [
                     "I was born in 1564 in a market town on the River Avon in England.",
@@ -2796,6 +3000,7 @@ const games = {
 
             {
                 answer: "Marie Curie",
+                level: "medium",
                 accepted: ["marie curie", "curie", "madame curie", "marie sklodowska curie", "maria sklodowska"],
                 clues: [
                     "I was born in Warsaw in 1867 and studied at a secret 'Flying University'.",
@@ -2809,6 +3014,7 @@ const games = {
 
             {
                 answer: "Genghis Khan",
+                level: "hard",
                 accepted: ["genghis khan", "chinggis khan", "genghis", "chingis khan"],
                 clues: [
                     "I was born around 1162 on the windswept steppes of Central Asia.",
@@ -2822,6 +3028,7 @@ const games = {
 
             {
                 answer: "Isaac Newton",
+                level: "easy",
                 accepted: ["isaac newton", "newton", "sir isaac newton"],
                 clues: [
                     "I was born on Christmas Day 1642 (old calendar) in Lincolnshire, England.",
@@ -2835,6 +3042,7 @@ const games = {
 
             {
                 answer: "Napoleon Bonaparte",
+                level: "easy",
                 accepted: ["napoleon bonaparte", "napoleon", "bonaparte", "napoleon i"],
                 clues: [
                     "I was born in 1769 on the Mediterranean island of Corsica.",
@@ -2848,6 +3056,7 @@ const games = {
 
             {
                 answer: "Confucius",
+                level: "hard",
                 accepted: ["confucius", "kongzi", "kong fuzi", "kong qiu"],
                 clues: [
                     "I lived around 551–479 BC in the state of Lu, in today's Shandong.",
@@ -2861,6 +3070,7 @@ const games = {
 
             {
                 answer: "Mahatma Gandhi",
+                level: "easy",
                 accepted: ["mahatma gandhi", "gandhi", "mohandas gandhi", "mohandas karamchand gandhi", "bapu"],
                 clues: [
                     "I was born in 1869 in Porbandar, a coastal town in western India.",
@@ -2874,6 +3084,7 @@ const games = {
 
             {
                 answer: "Nelson Mandela",
+                level: "medium",
                 accepted: ["nelson mandela", "mandela", "madiba"],
                 clues: [
                     "I was born in 1918 in the Eastern Cape; my birth name means 'troublemaker'.",
@@ -2887,6 +3098,7 @@ const games = {
 
             {
                 answer: "Abraham Lincoln",
+                level: "easy",
                 accepted: ["abraham lincoln", "lincoln", "abe lincoln"],
                 clues: [
                     "I was born in 1809 in a one-room log cabin in Kentucky.",
@@ -2900,6 +3112,7 @@ const games = {
 
             {
                 answer: "Julius Caesar",
+                level: "medium",
                 accepted: ["julius caesar", "caesar", "gaius julius caesar"],
                 clues: [
                     "I was born around 100 BC into an old patrician family in Rome.",
@@ -2913,6 +3126,7 @@ const games = {
 
             {
                 answer: "Joan of Arc",
+                level: "hard",
                 accepted: ["joan of arc", "jeanne d'arc", "saint joan", "joan"],
                 clues: [
                     "I was born around 1412 to a farming family in Domrémy, in north-east France.",
@@ -2926,6 +3140,7 @@ const games = {
 
             {
                 answer: "Charles Darwin",
+                level: "medium",
                 accepted: ["charles darwin", "darwin"],
                 clues: [
                     "I was born in Shrewsbury, England, on the very same day as Abraham Lincoln.",
@@ -2939,6 +3154,7 @@ const games = {
 
             {
                 answer: "Galileo Galilei",
+                level: "hard",
                 accepted: ["galileo galilei", "galileo", "galilei"],
                 clues: [
                     "I was born in Pisa in 1564, the same year as William Shakespeare.",
@@ -2952,6 +3168,7 @@ const games = {
 
             {
                 answer: "Queen Victoria",
+                level: "hard",
                 accepted: ["queen victoria", "victoria"],
                 clues: [
                     "I was born in 1819 at Kensington Palace in London.",
@@ -2965,6 +3182,7 @@ const games = {
 
             {
                 answer: "Marco Polo",
+                level: "hard",
                 accepted: ["marco polo"],
                 clues: [
                     "I was born around 1254 into a merchant family in Venice.",
@@ -2978,6 +3196,7 @@ const games = {
 
             {
                 answer: "Martin Luther King Jr.",
+                level: "medium",
                 accepted: ["martin luther king jr", "martin luther king", "mlk", "dr king", "mlk jr"],
                 clues: [
                     "I was born in Atlanta in 1929 and became a Baptist minister like my father.",
@@ -2991,6 +3210,7 @@ const games = {
 
             {
                 answer: "Nikola Tesla",
+                level: "medium",
                 accepted: ["nikola tesla", "tesla"],
                 clues: [
                     "I was born in 1856 to Serbian parents in a village in today's Croatia.",
@@ -3004,6 +3224,7 @@ const games = {
 
             {
                 answer: "Alexander the Great",
+                level: "medium",
                 accepted: ["alexander the great", "alexander", "alexander iii of macedon"],
                 clues: [
                     "I was born in Pella in 356 BC, the son of King Philip II.",
@@ -3030,6 +3251,7 @@ const games = {
         mysteries: [
             {
                 answer: "Light Bulb",
+                level: "easy",
                 accepted: ["light bulb", "the light bulb", "lightbulb", "electric light", "incandescent light bulb", "bulb", "light bulbs"],
                 clues: [
                     "Many inventors worked on me during the 1800s.",
@@ -3043,6 +3265,7 @@ const games = {
 
             {
                 answer: "Penicillin",
+                level: "hard",
                 accepted: ["penicillin", "penicilin"],
                 clues: [
                     "I was discovered partly by accident in a London laboratory.",
@@ -3056,6 +3279,7 @@ const games = {
 
             {
                 answer: "Internet",
+                level: "easy",
                 accepted: ["internet", "the internet", "the net"],
                 clues: [
                     "I grew out of a US military research network called ARPANET.",
@@ -3069,6 +3293,7 @@ const games = {
 
             {
                 answer: "Telephone",
+                level: "easy",
                 accepted: ["telephone", "the telephone", "phone", "landline", "the phone"],
                 clues: [
                     "I was patented in the USA in 1876.",
@@ -3082,6 +3307,7 @@ const games = {
 
             {
                 answer: "Printing Press",
+                level: "hard",
                 accepted: ["printing press", "the printing press", "printing", "press", "movable type"],
                 clues: [
                     "I was developed in Europe around 1440.",
@@ -3095,6 +3321,7 @@ const games = {
 
             {
                 answer: "Vaccine",
+                level: "medium",
                 accepted: ["vaccine", "vaccines", "a vaccine", "vaccination", "the vaccine", "jab"],
                 clues: [
                     "I teach your body to defend itself before it meets an enemy.",
@@ -3108,6 +3335,7 @@ const games = {
 
             {
                 answer: "Wheel",
+                level: "easy",
                 accepted: ["wheel", "the wheel", "wheels"],
                 clues: [
                     "I was invented about 5,500 years ago in Mesopotamia.",
@@ -3121,6 +3349,7 @@ const games = {
 
             {
                 answer: "Airplane",
+                level: "easy",
                 accepted: ["airplane", "aeroplane", "plane", "the airplane", "the aeroplane", "aircraft"],
                 clues: [
                     "My first successful powered flight lasted only 12 seconds.",
@@ -3134,6 +3363,7 @@ const games = {
 
             {
                 answer: "Electricity",
+                level: "medium",
                 accepted: ["electricity", "electric power", "electrical energy"],
                 clues: [
                     "Ancient Greeks noticed my effects by rubbing amber.",
@@ -3147,6 +3377,7 @@ const games = {
 
             {
                 answer: "Steam Engine",
+                level: "hard",
                 accepted: ["steam engine", "the steam engine", "steam engines"],
                 clues: [
                     "I was first used to pump water out of mines.",
@@ -3160,6 +3391,7 @@ const games = {
 
             {
                 answer: "Computer",
+                level: "medium",
                 accepted: ["computer", "the computer", "computers", "pc", "personal computer"],
                 clues: [
                     "Charles Babbage designed a mechanical version of me in the 1800s.",
@@ -3173,6 +3405,7 @@ const games = {
 
             {
                 answer: "Television",
+                level: "easy",
                 accepted: ["television", "tv", "the television", "the tv", "telly"],
                 clues: [
                     "John Logie Baird demonstrated an early version of me in 1926.",
@@ -3186,6 +3419,7 @@ const games = {
 
             {
                 answer: "Camera",
+                level: "easy",
                 accepted: ["camera", "the camera", "cameras", "photo camera"],
                 clues: [
                     "My ancestor was a dark room where a tiny hole projected an image.",
@@ -3199,6 +3433,7 @@ const games = {
 
             {
                 answer: "Radio",
+                level: "medium",
                 accepted: ["radio", "the radio", "wireless"],
                 clues: [
                     "Heinrich Hertz proved my invisible waves exist.",
@@ -3212,6 +3447,7 @@ const games = {
 
             {
                 answer: "Telescope",
+                level: "medium",
                 accepted: ["telescope", "the telescope", "telescopes"],
                 clues: [
                     "I first appeared in the Netherlands around 1608.",
@@ -3225,6 +3461,7 @@ const games = {
 
             {
                 answer: "Microscope",
+                level: "medium",
                 accepted: ["microscope", "the microscope", "microscopes"],
                 clues: [
                     "Dutch spectacle makers built my early versions around 1600.",
@@ -3238,6 +3475,7 @@ const games = {
 
             {
                 answer: "Battery",
+                level: "hard",
                 accepted: ["electric battery", "battery", "batteries", "the battery", "a battery"],
                 clues: [
                     "Alessandro Volta built my first version around 1800.",
@@ -3251,6 +3489,7 @@ const games = {
 
             {
                 answer: "DNA Double Helix",
+                level: "hard",
                 accepted: ["dna double helix", "dna", "double helix", "the double helix", "dna structure"],
                 clues: [
                     "My structure was revealed in 1953.",
@@ -3264,6 +3503,7 @@ const games = {
 
             {
                 answer: "Gravity",
+                level: "medium",
                 accepted: ["gravity", "law of gravity", "gravitation", "theory of gravity", "universal gravitation"],
                 clues: [
                     "Einstein later explained me as the bending of space and time.",
@@ -3277,6 +3517,7 @@ const games = {
 
             {
                 answer: "Compass",
+                level: "hard",
                 accepted: ["compass", "the compass", "magnetic compass"],
                 clues: [
                     "I was first invented in ancient China.",
@@ -3303,6 +3544,7 @@ const games = {
         mysteries: [
             {
                 answer: "Vincent van Gogh",
+                level: "easy",
                 accepted: ["vincent van gogh", "van gogh", "vincent"],
                 clues: [
                     "I was born in 1853 in the Netherlands, the son of a pastor.",
@@ -3316,6 +3558,7 @@ const games = {
 
             {
                 answer: "Frida Kahlo",
+                level: "easy",
                 accepted: ["frida kahlo", "frida", "kahlo"],
                 clues: [
                     "I was born in 1907 in Coyoacán, near Mexico City.",
@@ -3329,6 +3572,7 @@ const games = {
 
             {
                 answer: "Pablo Picasso",
+                level: "easy",
                 accepted: ["pablo picasso", "picasso"],
                 clues: [
                     "I was born in Málaga, Spain, in 1881 and spent most of my life in France.",
@@ -3342,6 +3586,7 @@ const games = {
 
             {
                 answer: "Leonardo da Vinci",
+                level: "easy",
                 accepted: ["leonardo da vinci", "leonardo", "da vinci"],
                 clues: [
                     "I was born in 1452 near a small town in Tuscany, Italy.",
@@ -3355,6 +3600,7 @@ const games = {
 
             {
                 answer: "Michelangelo",
+                level: "medium",
                 accepted: ["michelangelo", "michelangelo buonarroti", "buonarroti"],
                 clues: [
                     "I was born in 1475 in Caprese, a village in Tuscany.",
@@ -3368,6 +3614,7 @@ const games = {
 
             {
                 answer: "Claude Monet",
+                level: "medium",
                 accepted: ["claude monet", "monet"],
                 clues: [
                     "I was born in Paris in 1840 but grew up in Le Havre, in Normandy.",
@@ -3381,6 +3628,7 @@ const games = {
 
             {
                 answer: "Salvador Dalí",
+                level: "medium",
                 accepted: ["salvador dali", "dali"],
                 clues: [
                     "I was born in 1904 in Figueres, in Catalonia, Spain.",
@@ -3394,6 +3642,7 @@ const games = {
 
             {
                 answer: "Rembrandt",
+                level: "hard",
                 accepted: ["rembrandt", "rembrandt van rijn"],
                 clues: [
                     "I was born in Leiden in 1606, the son of a miller.",
@@ -3407,6 +3656,7 @@ const games = {
 
             {
                 answer: "Andy Warhol",
+                level: "medium",
                 accepted: ["andy warhol", "warhol"],
                 clues: [
                     "I was born in Pittsburgh in 1928 to parents from today's Slovakia.",
@@ -3420,6 +3670,7 @@ const games = {
 
             {
                 answer: "Mona Lisa",
+                level: "easy",
                 accepted: ["mona lisa", "la gioconda", "gioconda", "la joconde"],
                 clues: [
                     "I'm a portrait painted in oil on a poplar wood panel in the early 1500s.",
@@ -3433,6 +3684,7 @@ const games = {
 
             {
                 answer: "The Starry Night",
+                level: "easy",
                 accepted: ["the starry night", "starry night"],
                 clues: [
                     "I was painted in June 1889 in the south of France.",
@@ -3446,6 +3698,7 @@ const games = {
 
             {
                 answer: "The Scream",
+                level: "easy",
                 accepted: ["the scream", "scream"],
                 clues: [
                     "I was first made in 1893, and several painted and pastel versions of me exist.",
@@ -3459,6 +3712,7 @@ const games = {
 
             {
                 answer: "The Creation of Adam",
+                level: "medium",
                 accepted: ["the creation of adam", "creation of adam"],
                 clues: [
                     "I was painted in fresco around 1511 in Rome.",
@@ -3472,6 +3726,7 @@ const games = {
 
             {
                 answer: "The Last Supper",
+                level: "medium",
                 accepted: ["the last supper", "last supper", "il cenacolo"],
                 clues: [
                     "I was painted in the 1490s directly on a wall, not on canvas.",
@@ -3485,6 +3740,7 @@ const games = {
 
             {
                 answer: "Guernica",
+                level: "hard",
                 accepted: ["guernica", "gernika"],
                 clues: [
                     "I was painted in 1937 for the Spanish pavilion at a world's fair in Paris.",
@@ -3498,6 +3754,7 @@ const games = {
 
             {
                 answer: "The Birth of Venus",
+                level: "hard",
                 accepted: ["the birth of venus", "birth of venus"],
                 clues: [
                     "I was painted in the mid-1480s in Florence, on canvas, unusual at the time.",
@@ -3511,6 +3768,7 @@ const games = {
 
             {
                 answer: "The Great Wave",
+                level: "hard",
                 accepted: ["the great wave", "great wave", "the great wave off kanagawa", "great wave off kanagawa"],
                 clues: [
                     "I'm a Japanese woodblock print made around 1831.",
@@ -3524,6 +3782,7 @@ const games = {
 
             {
                 answer: "The Thinker",
+                level: "medium",
                 accepted: ["the thinker", "thinker", "le penseur"],
                 clues: [
                     "I was first designed around 1880 as part of a huge bronze door.",
@@ -3537,6 +3796,7 @@ const games = {
 
             {
                 answer: "The Kiss",
+                level: "hard",
                 accepted: ["the kiss", "kiss", "der kuss"],
                 clues: [
                     "I was painted in 1907–1908 in Vienna.",
@@ -3550,6 +3810,7 @@ const games = {
 
             {
                 answer: "American Gothic",
+                level: "hard",
                 accepted: ["american gothic"],
                 clues: [
                     "I was painted in 1930 by an artist from Iowa.",

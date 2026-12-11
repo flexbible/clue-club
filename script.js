@@ -26,6 +26,9 @@ let timerInterval = null;
 let secondsPassed = 0;
 
 let soundOn = readStorage("clueClubSound") !== "off";
+
+// difficulty: "easy", "medium", "hard" or "mix" (Easy for new players)
+let currentLevel = readStorage("clueClubLevel") || "easy";
 let audioContext = null;
 
 
@@ -242,22 +245,37 @@ function backToGames() {
 // 7. SELECT A RANDOM MYSTERY
 // =====================================================
 
+// only the mysteries of the chosen difficulty ("mix" = all of them)
+
+function getLevelMysteries(game) {
+
+    if (currentLevel === "mix") return game.mysteries;
+
+    const list = game.mysteries.filter(function(mystery) {
+        return mystery.level === currentLevel;
+    });
+
+    return list.length > 0 ? list : game.mysteries;
+}
+
+
 function getRandomMystery() {
 
+    const list = getLevelMysteries(currentGame);
     let randomIndex;
 
     do {
-        randomIndex = Math.floor(Math.random() * currentGame.mysteries.length);
+        randomIndex = Math.floor(Math.random() * list.length);
     }
 
     while (
         randomIndex === lastMysteryIndex &&
-        currentGame.mysteries.length > 1
+        list.length > 1
     );
 
     lastMysteryIndex = randomIndex;
 
-    return currentGame.mysteries[randomIndex];
+    return list[randomIndex];
 }
 
 
@@ -267,9 +285,12 @@ function restartGame() {
 
     const mystery = getRandomMystery();
 
+    const number = currentGame.mysteries.indexOf(mystery) + 1;
+
     startRound(
         mystery,
-        "✦ MYSTERY #" + String(lastMysteryIndex + 1).padStart(3, "0")
+        "✦ MYSTERY #" + String(number).padStart(3, "0") +
+        " · " + (mystery.level || "medium").toUpperCase()
     );
 }
 
@@ -1491,7 +1512,10 @@ function renderGameCards() {
 
         const count = document.createElement("div");
         count.className = "card-count";
-        count.textContent = game.mysteries.length + " MYSTERIES";
+        count.textContent =
+            getLevelMysteries(game).length + " " +
+            (currentLevel === "mix" ? "" : currentLevel.toUpperCase() + " ") +
+            "MYSTERIES";
 
         const button = document.createElement("button");
         button.textContent = "PLAY NOW ↗";
@@ -1509,7 +1533,29 @@ function renderGameCards() {
 
 
 // =====================================================
-// 24. WHEN THE WEBSITE OPENS
+// 24. DIFFICULTY PICKER
+// =====================================================
+
+function setLevel(level) {
+
+    currentLevel = level;
+    writeStorage("clueClubLevel", level);
+
+    renderLevelButtons();
+    renderGameCards();
+}
+
+
+function renderLevelButtons() {
+
+    document.querySelectorAll("#levelButtons button").forEach(function(button) {
+        button.classList.toggle("active", button.dataset.level === currentLevel);
+    });
+}
+
+
+// =====================================================
+// 25. WHEN THE WEBSITE OPENS
 // =====================================================
 
 // moves today's old Daily result into the new calendar
@@ -1530,26 +1576,8 @@ function renderGameCards() {
     }
 })();
 
+renderLevelButtons();
 renderGameCards();
 renderStatistics();
 renderDaily();
 renderProfileLink();
-
-
-// =====================================================
-// 25. WELCOME POP-UP
-// =====================================================
-
-function closeWelcome(event) {
-
-    // clicking on the card itself should not close it — only the dark background or the button
-    if (event && event.target !== event.currentTarget) return;
-
-    document.getElementById("welcomeOverlay").classList.add("hidden");
-}
-
-document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-        document.getElementById("welcomeOverlay").classList.add("hidden");
-    }
-});

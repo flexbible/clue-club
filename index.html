@@ -124,6 +124,17 @@
                 </button>
             </div>
 
+            <!-- DIFFICULTY PICKER -->
+            <div class="level-picker">
+                <span class="level-title">DIFFICULTY</span>
+                <div class="level-buttons" id="levelButtons">
+                    <button data-level="easy" onclick="setLevel('easy')">🟢 Easy</button>
+                    <button data-level="medium" onclick="setLevel('medium')">🟡 Medium</button>
+                    <button data-level="hard" onclick="setLevel('hard')">🔴 Hard</button>
+                    <button data-level="mix" onclick="setLevel('mix')">🎲 Mix</button>
+                </div>
+            </div>
+
             <!-- GAME CARDS are created automatically from mysteries.js -->
             <div class="game-grid" id="gameGrid"></div>
 
